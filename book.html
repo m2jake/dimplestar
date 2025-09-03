@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now - Dimple Star Transport</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="images/icon.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+	  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-bus"></i>
+                    Dimple Star Transport
+                </div>
+                
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="terminal.html">Terminals</a></li>
+                        <li><a href="routeschedule.html">Routes / Schedules</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li class="current"><a href="book.html">Book Now</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="auth-buttons">
+                    <a href="signlog.php" class="login">Login</a>
+                    <a href="signlog.php" class="signup">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="booking-section">
+        <div class="booking-container">
+            <h1 class="booking-heading">BOOK NOW!</h1>
+            
+            <form action="/dimplestar/book.php" method="post" class="booking-form">
+                <div class="form-group full-width">
+                    <label>Trip Type:</label>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="one-way" name="way" value="1" checked onclick="document.getElementById('datepick2').disabled=true">
+                            <label for="one-way">One Way</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="two-way" name="way" value="2" onclick="document.getElementById('datepick2').disabled=false">
+                            <label for="two-way">Round Trip</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="Origin">Origin:</label>
+                    <select id="Origin" name="Origin" required>
+                        <option value="0">Select Origin</option>
+                        <option value="San Lazaro">San Lazaro</option>
+                        <option value="Espana">Espana</option>
+                        <option value="Alabang">Alabang</option>
+                        <option value="Cabuyao">Cabuyao</option>
+                        <option value="Naujan">Naujan</option>
+                        <option value="Victoria">Victoria</option>
+                        <option value="Pinamalayan">Pinamalayan</option>
+                        <option value="Gloria">Gloria</option>
+                        <option value="Bongabong">Bongabong</option>
+                        <option value="Roxas">Roxas</option>
+                        <option value="Mansalay">Mansalay</option>
+                        <option value="Bulalacao">Bulalacao</option>
+                        <option value="Magsaysay">Magsaysay</option>
+                        <option value="San Jose">San Jose</option>
+                        <option value="Pola">Pola</option>
+                        <option value="Soccoro">Soccoro</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="Destination">Destination:</label>
+                    <select id="Destination" name="Destination" required>
+                        <option value="0">Select Destination</option>
+                        <option value="San Lazaro">San Lazaro</option>
+                        <option value="Espana">Espana</option>
+                        <option value="Alabang">Alabang</option>
+                        <option value="Cabuyao">Cabuyao</option>
+                        <option value="Naujan">Naujan</option>
+                        <option value="Victoria">Victoria</option>
+                        <option value="Pinamalayan">Pinamalayan</option>
+                        <option value="Gloria">Gloria</option>
+                        <option value="Bongabong">Bongabong</option>
+                        <option value="Roxas">Roxas</option>
+                        <option value="Mansalay">Mansalay</option>
+                        <option value="Bulalacao">Bulalacao</option>
+                        <option value="Magsaysay">Magsaysay</option>
+                        <option value="San Jose">San Jose</option>
+                        <option value="Pola">Pola</option>
+                        <option value="Soccoro">Soccoro</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="no_of_pass">Number of Passengers:</label>
+                    <input type="number" id="no_of_pass" name="no_of_pass" min="1" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="datepick1">Departure Date:</label>
+                    <input id="datepick1" name="Departure" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="datepick2">Return Date:</label>
+                    <input id="datepick2" name="Return" disabled>
+                </div>
+                
+                <div class="form-group">
+                    <label for="bustype">Bus Type:</label>
+                    <select id="bustype" name="bustype" required>
+                        <option value="0">Select Bus Type</option>
+                        <option value="Air Conditioned">Air Conditioned</option>
+                        <option value="Ordinary">Ordinary</option>
+                    </select>
+                </div>
+                
+                <div class="form-group full-width">
+                    <button type="submit" name="submit" class="submit-btn">Search Available Trips</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-bus"></i> Dimple Star Transport
+                </div>
+                <div class="copyright">
+                    &copy; 2023 Dimple Star Transport. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="js/datepickr.js"></script>
+    <script type="text/javascript">
+        new datepickr('datepick1', {
+            'dateFormat': '20y-m-d'
+        });
+        
+        new datepickr('datepick2', {
+            'dateFormat': '20y-m-d'
+        });
+    </script>
+</body>
+</html>

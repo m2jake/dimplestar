@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us - Dimple Star Transport</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="icon" href="images/icon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-bus"></i> Dimple Star Transport
+                </div>
+                <nav>
+                    <ul>
+                          <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="terminal.html">Terminals</a></li>
+                        <li><a href="routeschedule.html">Routes / Schedules</a></li>
+                       <li class="current"><a href="contact.html">Contact</a></li>
+                        <li><a href="book.html">Book Now</a></li>
+                    </ul>
+                </nav>
+                <div class="auth-buttons">
+                    <a href="signlog.php" class="login">Login</a>
+                    <a href="signlog.php" class="signup">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    
+    <section class="contact-section">
+        <div class="contact-info">
+            <h1>Contact Us</h1>
+            <p>Dimple Star Transport</p>
+            <p>Block 1 lot 10, Southpoint Subd.</p>
+            <p>Brgy Banay-Banay, Cabuyao, Laguna</p>
+            <p><strong>Phone:</strong> 0929 209 0712</p>
+        </div>
+        <div class="contact-form">
+            <h3>Send Us a Message</h3>
+            <form class="validate" action="messageexec.php" method="POST">
+                <p>
+                    <label for="name" class="required label">Name:</label>
+                    <input id="name" class="contactform" type="text" name="name" required />
+                </p>
+                <p>
+                    <label for="email" class="required label">Email:</label>
+                    <input id="email" class="contactform" placeholder="martinez@gmail.com" type="email" name="email" required />
+                </p>
+                <p>
+                    <label for="subject" class="required label">Subject:</label>
+                    <input id="subject" class="contactform" type="text" name="subject" required />
+                </p>
+                <p>
+                    <label for="message" class="required label">Message:</label>
+                    <textarea id="message" class="contactform" name="message" cols="28" rows="5" required></textarea>
+                </p>
+                <p>
+                    <input class="submit" id="submit-button" type="submit" name="Submit" value="Submit" />
+                </p>
+            </form>
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-bus"></i> Dimple Star Transport
+                </div>
+                <div class="copyright">
+                    &copy; 2023 Dimple Star Transport. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
